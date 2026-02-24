@@ -10,7 +10,7 @@ jobs:
 
     steps:
       # ① ソース取得
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       # ② Python 環境
       - uses: actions/setup-python@v5
