@@ -31,7 +31,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: docker/login-action@v3 # GitHub Container Registryへのログイン
+      - uses: docker/login-action@v4 # GitHub Container Registryへのログイン
         with:
           registry: ghcr.io
           username: ${{ github.actor }}
